@@ -1,0 +1,17 @@
+{
+  "name": "siliconflow-multimodal-mcp-poc",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js Model Context Protocol (MCP) server for SiliconFlow Global & CN Multimodal APIs (Models, Image, Audio/TTS, Async Video).",
+  "type": "module",
+  "bin": {
+    "siliconflow-mcp": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/server.test.mjs",
+    "start": "node ./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
